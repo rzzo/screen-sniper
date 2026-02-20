@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Screen Sniper",
+  "version": "0.1.0",
+  "identifier": "co.screensniper.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Screen Sniper",
+        "label": "main",
+        "width": 1200,
+        "height": 860,
+        "minWidth": 920,
+        "minHeight": 620,
+        "center": true,
+        "alwaysOnTop": true,
+        "resizable": true,
+        "decorations": false,
+        "transparent": false
+      }
+    ],
+    "security": {
+      "csp": null,
+      "capabilities": ["main-capability"]
+    },
+    "macOSPrivateApi": true
+  },
+  "bundle": {
+    "active": false,
+    "targets": ["app"],
+    "macOS": {
+      "frameworks": [],
+      "minimumSystemVersion": "14.0"
+    }
+  }
+}

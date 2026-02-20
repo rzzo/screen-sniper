@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 34 38% 96%;
+  --foreground: 24 32% 14%;
+  --card: 38 52% 92%;
+  --card-foreground: 24 32% 14%;
+  --muted: 32 34% 88%;
+  --muted-foreground: 20 14% 34%;
+  --accent: 17 86% 48%;
+  --accent-foreground: 40 70% 97%;
+  --destructive: 0 84% 56%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 24 25% 76%;
+  --ring: 17 86% 48%;
+  --radius: 0.9rem;
+}
+
+* {
+  @apply border-border;
+}
+
+html,
+body {
+  @apply h-full w-full;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  background-image:
+    radial-gradient(circle at 15% 10%, hsl(16 88% 52% / 0.2), transparent 35%),
+    radial-gradient(circle at 88% 40%, hsl(24 84% 56% / 0.22), transparent 34%),
+    linear-gradient(160deg, hsl(38 42% 94%), hsl(28 48% 90%));
+}
+
+body.overlay-mode {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background-color: hsl(21 20% 56% / 0.6);
+}

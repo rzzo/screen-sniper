@@ -1,0 +1,20 @@
+# Node/Vite
+node_modules/
+nodemodules/
+dist/
+.vite/
+*.log
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Tauri/Rust build outputs
+src-tauri/target/
+
+# OS/editor/local tooling
+.DS_Store
+.cursor/
+.claude/
+.codex/
